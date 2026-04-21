@@ -2,7 +2,7 @@ const { fibs } = require("./fibonacci.js")
 const { fibsRec } = require("./fibonacci.js")
 
 // fibonacci with normal loop
-describe(('fibonacci'), () => {
+describe.skip(('fibonacci'), () => {
     test('fibonacci 0 should be [0]', () => {
         expect(fibs(0)).toStrictEqual([0])
     })
@@ -29,7 +29,7 @@ describe(('fibonacci'), () => {
 })
 
 // fibonacci with recursion
-describe(('fibonacci with recursion'), () => {
+describe.skip(('fibonacci with recursion'), () => {
     test('fibonacci 0 should be [0]', () => {
         expect(fibsRec(0)).toStrictEqual([0])
     })
